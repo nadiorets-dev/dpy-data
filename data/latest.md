@@ -1,106 +1,106 @@
-# Shorts del nicho — 2026-12-29 18:17 UTC
+# Shorts del nicho — 2026-12-30 23:06 UTC
 
 Ordenados por múltiplo sobre la mediana de su propio canal (últimos 30 días). ✅ = pasa el filtro (≤14 días y ≥2× o ≥100.000 vistas).
 
 | ✅ | Múltiplo | Vistas | Días | Título | Canal | URL |
 |---|---|---|---|---|---|---|
-|  | 4363.71× | 5,618,281 | 14.4 | Motivation vs Discipline vs Obsession: Who Survives The Bear Cave? 🐻 #motivation #discipline #shorts | stikoo2.0 | https://www.youtube.com/shorts/KYrt54jWbKM |
-| ✅ | 2243.04× | 2,489,776 | 2.7 | Dont Follow the Crowd  #discipline #animation #motivation | Two Paths | https://www.youtube.com/shorts/bw07ozs9m68 |
-| ✅ | 1020.22× | 1,132,447 | 0.7 | Comfort Grows Weak Roots #discipline #animation #motivation | Two Paths | https://www.youtube.com/shorts/ChfgVSCWap8 |
-| ✅ | 836.8× | 1,674,438 | 3.1 | Who Breaks Free? Obsession vs Discipline vs Motivation | Stickman Mindset | https://www.youtube.com/shorts/GwXG11QdmqQ |
-|  | 694.93× | 48,241,911 | 16.3 | Talent vs Motivation vs Discipline #shorts #discipline #motivation | Mind Frame | https://www.youtube.com/shorts/NO1dkOTUp8Y |
-|  | 577.85× | 5,917,802 | 20.2 | Motivation vs Discipline vs Obsession: Who Lets Go Last? 💀 #shorts | DOER DAILY | https://www.youtube.com/shorts/KY9kaGKoAcE |
-| ✅ | 573.65× | 1,452,487 | 3.3 | Discipline vs Obsession. Then Came Greed. (Part 4) | stress films | https://www.youtube.com/shorts/1aCDLSA75XU |
-|  | 427.52× | 5,146,479 | 14.1 | Motivation vs Discipline vs Obsession: 365 Days, One Seed | Yellow Scarf Animated | https://www.youtube.com/shorts/o0kWnPpsOus |
-| ✅ | 393.62× | 6,040,137 | 10.4 | Motivation vs Discipline vs Obsession vs Madness: Who Survives the Night? 😴 #shorts | Kenetic__Motion | https://www.youtube.com/shorts/io9xbWRMqF0 |
-| ✅ | 323.8× | 8,238,028 | 3.8 | Everyone Dropped It. He Didn't. 🧱 #shorts  | MindShift Animation | https://www.youtube.com/shorts/86NpBdagpok |
-|  | 296.49× | 56,617,298 | 16.3 | Motivation vs Discipline vs Obsession: Who Digs Out Of The Bear Cave First 🐻 #motivation #discipline | DeepThought Animation | https://www.youtube.com/shorts/iFmr4i2EAB4 |
-| ✅ | 287.43× | 8,733,197 | 6.0 | Breaking Free! Who Would You Go Back For? #discipline #stickman #animation | Grit Club | https://www.youtube.com/shorts/FLhl0_YG4Zk |
-|  | 280.58× | 9,824,542 | 27.2 | Fear vs Focus vs Anger — who gets out? 🩸🔥 | The Animated Mind | https://www.youtube.com/shorts/HNPwbBO-ilI |
-| ✅ | 196.44× | 2,364,763 | 6.1 | He Had 0 Floors. Then This Happened. | Yellow Scarf Animated | https://www.youtube.com/shorts/GOMCpFM88iQ |
-|  | 155.5× | 954,231 | 24.2 | Motivation vs Discipline vs Fear vs Ego: Who Survives The Falling Elevator? #shorts | Stickoic Animation | https://www.youtube.com/shorts/xujNHp-S9W4 |
-| ✅ | 154.25× | 3,393,244 | 2.4 | This box opens from inside  #discipline #animation | NØ EXCUSES | https://www.youtube.com/shorts/aQhshzj_k24 |
-| ✅ | 143.81× | 4,974,103 | 11.3 | Motivation vs Discipline vs Obsession: Who Digs Out Of The Zombie Graveyard? 🧟 #shorts #motivation | Only One Finishes | https://www.youtube.com/shorts/lmWgic6jvz4 |
-| ✅ | 141.75× | 3,118,218 | 6.4 | Never Follow the Crowd  #discipline #animation | NØ EXCUSES | https://www.youtube.com/shorts/McIdM8MUxx8 |
-| ✅ | 141.56× | 4,301,125 | 4.1 | The Great Escape! Freedom or Family? #discipline #stickman #animation | Grit Club | https://www.youtube.com/shorts/iERBUZqk1HE |
-| ✅ | 133.77× | 1,659,808 | 12.0 | Who Survives the Fall? Motivation vs Ego vs Obsession vs Discipline | Fiizz clips | https://www.youtube.com/shorts/KUGWncoYsL0 |
-| ✅ | 126.64× | 1,943,326 | 6.4 | Motivation vs Discipline vs Obsession vs Madness: Who Survives the Cold? 🥶 #shorts | Kenetic__Motion | https://www.youtube.com/shorts/9hpTReQdDO0 |
-|  | 121.96× | 2,494,182 | 28.8 | Motivation vs Discipline vs Obsession vs Self-Belief 🔥 / 365 Days of Progress #motivation | 𝐔𝐧𝐐𝐮𝐢𝐭 | https://www.youtube.com/shorts/G8_HVLtYpxw |
-| ✅ | 118.09× | 5,211,396 | 9.1 | The Loudest Goes First 🐻 #discipline #motivation | Discipline In Motion | https://www.youtube.com/shorts/bJcWNDws7Qo |
-| ✅ | 115.38× | 2,538,132 | 3.0 | The More We Scroll the less we grow  #discipline #animation #obsession #stickman | NØ EXCUSES | https://www.youtube.com/shorts/FEhgWjb4kK4 |
-| ✅ | 112.87× | 385,174 | 4.7 | Ego vs Heartbroken vs Motivation vs Discipline: Who Outruns the Giant Drill? 💔 | Stick Rivals | https://www.youtube.com/shorts/Mg64NduTmVM |
-|  | 103.23× | 352,256 | 15.7 | Ego vs Heartbroken vs Motivation vs Discipline: Who Outruns the Grinder? 💔 | Stick Rivals | https://www.youtube.com/shorts/OprMM1AkeeI |
-| ✅ | 97.12× | 3,855,285 | 3.6 | Would You Trade Your Years For Money?! | MindsetEvolving | https://www.youtube.com/shorts/9POzvRhL9p4 |
-|  | 91.71× | 2,941,249 | 18.6 | Who Escaped The Avalanche? / #motivation #discipline #shorts | Galactic Psycho | https://www.youtube.com/shorts/JmVlYnpMG7o |
-|  | 89.62× | 549,961 | 25.9 | Motivation vs Discipline vs Obsession vs Madness: Who Escapes The Sinking Car? #shorts | Stickoic Animation | https://www.youtube.com/shorts/qmxeBa3SGlo |
-|  | 82.62× | 1,689,589 | 26.8 | Motivation vs Discipline vs Obsession vs Self-Belief / 365 Days of Push-Ups 🔥 #motivation | 𝐔𝐧𝐐𝐮𝐢𝐭 | https://www.youtube.com/shorts/X7RJKj_ysHw |
-|  | 78.63× | 2,626,080 | 25.5 | Who Escapes the Hallways? 🚪 #animation #mindset | MindHold | https://www.youtube.com/shorts/A3L4hdEuEBg |
-|  | 73.31× | 3,067,554 | 23.0 | Only ONE Of Them Escaped The Monster… Which One Are You? | Shadow Animated | https://www.youtube.com/shorts/pt-8qNsMHo4 |
-| ✅ | 70.77× | 91,110 | 13.4 | Hard Work Beats Money: Who Reaches The Top First? 💰🔥 #dicipline #motivation | stikoo2.0 | https://www.youtube.com/shorts/mRkr5LGERtg |
-| ✅ | 68.67× | 234,345 | 4.1 | Everyone Joined the Line. He Built a Door. 🚪 | Stick Rivals | https://www.youtube.com/shorts/TeCK2BECi3s |
-|  | 67.75× | 2,834,860 | 14.0 | He Laughed at Him… Until the Desert 🌵 | Shadow Animated | https://www.youtube.com/shorts/nLvLoGN-cFM |
-|  | 67.57× | 6,719,154 | 24.0 | Who Escapes The Crushing Room? #shorts | Mindset Escape | https://www.youtube.com/shorts/VRhF6urKiXs |
-|  | 66.4× | 2,635,668 | 22.8 | Who deserves the win?! #motivation #discipline #mindset | MindsetEvolving | https://www.youtube.com/shorts/6b6WWmvNfOA |
-|  | 64.73× | 2,162,005 | 24.3 | Who Escapes the Cave? 🕳️ #mindset #discipline | MindHold | https://www.youtube.com/shorts/Ap66pvG1avI |
-| ✅ | 60.66× | 2,098,079 | 12.3 | Motivation vs Discipline vs Obsession: Who Digs Out Of The Polar Bear Cave? 🐻‍❄️ #shorts #motivation | Only One Finishes | https://www.youtube.com/shorts/ovTyzHntzAw |
-| ✅ | 59.93× | 1,022,803 | 5.9 | WHO STOPS THE BUS? Calm vs Rage vs Ego. #stickman #motivation #motivational #animation #shorts | Mindset Race | https://www.youtube.com/shorts/KdsMC0A1Cu0 |
-|  | 59.69× | 11,399,105 | 17.3 | Motivation vs Discipline vs Obsession: Who Can Escape The T-Rex First 🦖🚤 #motivation #discipline | DeepThought Animation | https://www.youtube.com/shorts/T52FZYDAODs |
-|  | 55.09× | 940,269 | 22.0 | Three Mindsets, one rope, one safe zone. #stickman #motivation #motivational #animation #shorts | Mindset Race | https://www.youtube.com/shorts/0KdXL8zvEHM |
-| ✅ | 54.44× | 2,402,671 | 3.1 | Whose Smile Are You Wearing? 🙂 #motivation #discipline | Discipline In Motion | https://www.youtube.com/shorts/L3fRJA-pneQ |
-| ✅ | 53.28× | 545,673 | 10.2 | Motivation vs Discipline vs Obsession: Who Holds On Longest Over The Shark Sea? 💀 | DOER DAILY | https://www.youtube.com/shorts/ZWUuG3WZHrw |
-|  | 52.08× | 1,400,507 | 26.1 | Builder vs Consumer🔧One job, one pipe… what if it gets cut? #shorts #discipline #mindset #motivation | Slow Mind  | https://www.youtube.com/shorts/t_a0TgXJocw |
-|  | 49.57× | 30,994,116 | 27.3 | Mentalities Stuck In Prison: Who Escapes First? #shorts | Varkyn | https://www.youtube.com/shorts/oKhoUx_J-KQ |
-| ✅ | 47.76× | 815,178 | 6.5 | Who Stops the Train?  CALM vs RAGE vs EGO #stickman #motivation #motivational #animation #shorts | Mindset Race | https://www.youtube.com/shorts/v6fx3X_h57Y |
-| ✅ | 47.47× | 52,695 | 3.1 | Your Time Will Come #discipline #animation #motivation | Two Paths | https://www.youtube.com/shorts/MSX20uahPfU |
-| ✅ | 47.08× | 52,263 | 1.8 | Dont Turn Back Now  #discipline #animation #motivation | Two Paths | https://www.youtube.com/shorts/QahXjkcbDvM |
-| ✅ | 46.27× | 557,029 | 9.8 | Motivation vs Discipline vs Obsession: 365 Days, One Well | Yellow Scarf Animated | https://www.youtube.com/shorts/5E_pktFvuXg |
-| ✅ | 44.45× | 1,130,781 | 4.8 | Motivation vs Discipline vs Obsession vs Anger: Who Digs Deepest? ⛏️ #shorts  | MindShift Animation | https://www.youtube.com/shorts/Xbl7GX3oIhI |
-|  | 43.63× | 8,330,866 | 21.2 | Motivation vs Discipline vs Obsession: Who Climbs Out Of The Snake Pit 🐍 #motivation  #discipline | DeepThought Animation | https://www.youtube.com/shorts/6ihRQA-FeJA |
-|  | 43.21× | 1,443,085 | 23.3 | Who Breaks Under Pressure? 🔦 #discipline #mindset | MindHold | https://www.youtube.com/shorts/Hg6Zh-foQQQ |
-| ✅ | 42.89× | 516,283 | 5.1 | They Laughed at His 47 Losses. Then He Unlocked the Chain. | Yellow Scarf Animated | https://www.youtube.com/shorts/ACPK7_49t50 |
-| ✅ | 42.19× | 1,073,306 | 2.8 | Everyone Burned It 🔥 #discipline #motivation #shorts #usa #unitedstates | MindShift Animation | https://www.youtube.com/shorts/wXslvp-rsB4 |
-| ✅ | 40.58× | 1,698,226 | 2.0 | Comfort Kills Roots 🌳 | Shadow Animated | https://www.youtube.com/shorts/gcGlHCUxYxw |
-| ✅ | 39.69× | 406,514 | 11.1 | Motivation vs Discipline vs Obsession: Who Survives 100 Floors Up In A Storm? 💀 | DOER DAILY | https://www.youtube.com/shorts/A_J6CxKj8AY |
-|  | 38.92× | 664,330 | 23.2 | Three different mindsets. One elevator challenge.#stickman #motivation#motivational#animation#shorts | Mindset Race | https://www.youtube.com/shorts/WubYc4irdNk |
-| ✅ | 37.92× | 982,369 | 4.3 | Motivation vs Ego vs Talent vs Discipline: Who Escapes The Pit? 🕳 | I am Stayhungry | https://www.youtube.com/shorts/AIJ4k-GkU5E |
-| ✅ | 37.52× | 48,301 | 10.5 | When Discipline becomes Obsession | stikoo2.0 | https://www.youtube.com/shorts/isfuP-SuZfg |
+|  | 4411.05× | 5,624,087 | 15.6 | Motivation vs Discipline vs Obsession: Who Survives The Bear Cave? 🐻 #motivation #discipline #shorts | stikoo2.0 | https://www.youtube.com/shorts/KYrt54jWbKM |
+| ✅ | 3939.45× | 5,678,718 | 1.9 | Comfort Grows Weak Roots #discipline #animation #motivation | Two Paths | https://www.youtube.com/shorts/ChfgVSCWap8 |
+| ✅ | 2051.61× | 2,957,400 | 3.9 | Dont Follow the Crowd  #discipline #animation #motivation | Two Paths | https://www.youtube.com/shorts/bw07ozs9m68 |
+| ✅ | 1467.41× | 12,319,655 | 3.7 | You fell. now get up. #motivation #obsession #humanity #stickman #discipline #foryou#inspiration | True Frames | https://www.youtube.com/shorts/SM4QObhG7yw |
+| ✅ | 699.65× | 5,873,888 | 6.7 | The more we scroll, the less we grow. #motivation #obsession #humanity #stickman #discipline | True Frames | https://www.youtube.com/shorts/Sh-m5_ZnZS4 |
+|  | 547.85× | 5,934,844 | 21.4 | Motivation vs Discipline vs Obsession: Who Lets Go Last? 💀 #shorts | DOER DAILY | https://www.youtube.com/shorts/KY9kaGKoAcE |
+| ✅ | 538.67× | 1,890,192 | 4.5 | Discipline vs Obsession. Then Came Greed. (Part 4) | stress films | https://www.youtube.com/shorts/1aCDLSA75XU |
+| ✅ | 456.56× | 6,151,976 | 11.6 | Motivation vs Discipline vs Obsession vs Madness: Who Survives the Night? 😴 #shorts | Kenetic__Motion | https://www.youtube.com/shorts/io9xbWRMqF0 |
+| ✅ | 308.74× | 2,592,052 | 3.6 | Mom holds dad fights. #motivation #discipline #consistency #inspiration#parents#dad #foryou#stickman | True Frames | https://www.youtube.com/shorts/3HLjwoLL58w |
+|  | 302.54× | 9,831,963 | 28.4 | Fear vs Focus vs Anger — who gets out? 🩸🔥 | The Animated Mind | https://www.youtube.com/shorts/HNPwbBO-ilI |
+|  | 288.95× | 56,628,542 | 17.5 | Motivation vs Discipline vs Obsession: Who Digs Out Of The Bear Cave First 🐻 #motivation #discipline | DeepThought Animation | https://www.youtube.com/shorts/iFmr4i2EAB4 |
+| ✅ | 252.51× | 1,931,733 | 4.3 | Who Breaks Free? Obsession vs Discipline vs Motivation | Stickman Mindset | https://www.youtube.com/shorts/GwXG11QdmqQ |
+| ✅ | 249.2× | 8,588,076 | 5.0 | Everyone Dropped It. He Didn't. 🧱 #shorts  | MindShift Animation | https://www.youtube.com/shorts/86NpBdagpok |
+| ✅ | 241.83× | 8,854,183 | 7.2 | Breaking Free! Who Would You Go Back For? #discipline #stickman #animation | Whatnot Motion | https://www.youtube.com/shorts/FLhl0_YG4Zk |
+| ✅ | 218.16× | 1,575,800 | 5.7 | Nobody Would Have Seen the Mistake #craft #discipline #stickman #animation #shorts | marukunAnimated | https://www.youtube.com/shorts/k-3JB5YyHd4 |
+| ✅ | 201.15× | 5,604,588 | 1.5 | He Stopped to Help. Then He Got Pushed. 💔 #discipline​ #motivation​ #inspiration​ #foryou​ #mindset​ | Slow Mind  | https://www.youtube.com/shorts/5Sn_7uEjzpY |
+| ✅ | 152.57× | 1,666,332 | 13.2 | Who Survives the Fall? Motivation vs Ego vs Obsession vs Discipline | Fiizz clips | https://www.youtube.com/shorts/KUGWncoYsL0 |
+| ✅ | 146.67× | 1,976,303 | 7.6 | Motivation vs Discipline vs Obsession vs Madness: Who Survives the Cold? 🥶 #shorts | Kenetic__Motion | https://www.youtube.com/shorts/9hpTReQdDO0 |
+|  | 146.19× | 954,330 | 25.4 | Motivation vs Discipline vs Fear vs Ego: Who Survives The Falling Elevator? #shorts | Stickoic Animation | https://www.youtube.com/shorts/xujNHp-S9W4 |
+| ✅ | 145.91× | 4,974,591 | 12.5 | Motivation vs Discipline vs Obsession: Who Digs Out Of The Zombie Graveyard? 🧟 #shorts #motivation | Only One Finishes | https://www.youtube.com/shorts/lmWgic6jvz4 |
+| ✅ | 142.57× | 553,759 | 12.1 | Motivation Vs Discipline Vs Obsession Vs Madness. Who escapes first?#shorts | The Animated Moves | https://www.youtube.com/shorts/4cYhvauVgFE |
+| ✅ | 139.66× | 3,395,699 | 3.6 | This box opens from inside  #discipline #animation | NØ EXCUSES | https://www.youtube.com/shorts/aQhshzj_k24 |
+| ✅ | 128.27× | 3,118,784 | 7.6 | Never Follow the Crowd  #discipline #animation | NØ EXCUSES | https://www.youtube.com/shorts/McIdM8MUxx8 |
+| ✅ | 118.43× | 4,335,895 | 5.3 | The Great Escape! Freedom or Family? #discipline #stickman #animation | Whatnot Motion | https://www.youtube.com/shorts/iERBUZqk1HE |
+| ✅ | 106.17× | 391,083 | 5.9 | Ego vs Heartbroken vs Motivation vs Discipline: Who Outruns the Giant Drill? 💔 | Stick Rivals | https://www.youtube.com/shorts/Mg64NduTmVM |
+| ✅ | 104.48× | 2,540,389 | 4.2 | The More We Scroll the less we grow  #discipline #animation #obsession #stickman | NØ EXCUSES | https://www.youtube.com/shorts/FEhgWjb4kK4 |
+| ✅ | 101.34× | 850,768 | 4.7 | Struggle Builds Strong Roots. #motivation #obsession #stickman #discipline #foryou #inspiration | True Frames | https://www.youtube.com/shorts/Yuhuh_W9j3E |
+|  | 95.66× | 352,352 | 16.9 | Ego vs Heartbroken vs Motivation vs Discipline: Who Outruns the Grinder? 💔 | Stick Rivals | https://www.youtube.com/shorts/OprMM1AkeeI |
+|  | 94.62× | 2,966,760 | 19.8 | Who Escaped The Avalanche? / #motivation #discipline #shorts | Galactic Psycho | https://www.youtube.com/shorts/JmVlYnpMG7o |
+|  | 94.11× | 2,627,284 | 26.7 | Who Escapes the Hallways? 🚪 #animation #mindset | MindHold | https://www.youtube.com/shorts/A3L4hdEuEBg |
+| ✅ | 92.21× | 774,133 | 5.7 | Money fades hard work pays. #motivation #obsession #stickman  #discipline #foryou #inspiration | True Frames | https://www.youtube.com/shorts/gfdDa-zioqE |
+|  | 84.26× | 550,035 | 27.1 | Motivation vs Discipline vs Obsession vs Madness: Who Escapes The Sinking Car? #shorts | Stickoic Animation | https://www.youtube.com/shorts/qmxeBa3SGlo |
+| ✅ | 81.11× | 5,262,020 | 10.3 | The Loudest Goes First 🐻 #discipline #motivation | Discipline In Motion | https://www.youtube.com/shorts/bJcWNDws7Qo |
+|  | 77.5× | 2,163,569 | 25.5 | Who Escapes the Cave? 🕳️ #mindset #discipline | MindHold | https://www.youtube.com/shorts/Ap66pvG1avI |
+| ✅ | 76.75× | 6,061,699 | 6.1 | Why Is Everyone Staying Silent? 🤫 #shorts #motivation #animation #stickman | Stick Works | https://www.youtube.com/shorts/KqPb3a-dC1I |
+|  | 73.96× | 3,096,840 | 24.2 | Only ONE Of Them Escaped The Monster… Which One Are You? | Shadow Animated | https://www.youtube.com/shorts/pt-8qNsMHo4 |
+|  | 71.46× | 91,114 | 14.6 | Hard Work Beats Money: Who Reaches The Top First? 💰🔥 #dicipline #motivation | stikoo2.0 | https://www.youtube.com/shorts/mRkr5LGERtg |
+| ✅ | 69.13× | 580,353 | 2.7 | Take it off. life awaits. #motivation #obsession #humanity #stickman #discipline #foryou#inspiration | True Frames | https://www.youtube.com/shorts/Y1UXnvEzZvU |
+|  | 67.95× | 6,719,536 | 25.2 | Who Escapes The Crushing Room? #shorts | Mindset Escape | https://www.youtube.com/shorts/VRhF6urKiXs |
+|  | 67.74× | 2,836,492 | 15.2 | He Laughed at Him… Until the Desert 🌵 | Shadow Animated | https://www.youtube.com/shorts/nLvLoGN-cFM |
+| ✅ | 64.05× | 235,942 | 5.3 | Everyone Joined the Line. He Built a Door. 🚪 | Stick Rivals | https://www.youtube.com/shorts/TeCK2BECi3s |
+| ✅ | 62.07× | 2,116,128 | 13.5 | Motivation vs Discipline vs Obsession: Who Digs Out Of The Polar Bear Cave? 🐻‍❄️ #shorts #motivation | Only One Finishes | https://www.youtube.com/shorts/ovTyzHntzAw |
+| ✅ | 60.31× | 1,035,898 | 7.1 | WHO STOPS THE BUS? Calm vs Rage vs Ego. #stickman #motivation #motivational #animation #shorts | Mindset Race | https://www.youtube.com/shorts/KdsMC0A1Cu0 |
+|  | 58.19× | 11,403,765 | 18.5 | Motivation vs Discipline vs Obsession: Who Can Escape The T-Rex First 🦖🚤 #motivation #discipline | DeepThought Animation | https://www.youtube.com/shorts/T52FZYDAODs |
+| ✅ | 55.87× | 2,339,329 | 3.2 | Comfort Kills Roots 🌳 | Shadow Animated | https://www.youtube.com/shorts/gcGlHCUxYxw |
+|  | 54.87× | 942,417 | 23.2 | Three Mindsets, one rope, one safe zone. #stickman #motivation #motivational #animation #shorts | Mindset Race | https://www.youtube.com/shorts/0KdXL8zvEHM |
+| ✅ | 53.01× | 382,875 | 4.7 | He Lost in 4 Moves. Every Sunday. #motivation #discipline #chess #stickman #shorts | marukunAnimated | https://www.youtube.com/shorts/KJD6PeBfg7w |
+|  | 51.18× | 1,426,016 | 27.3 | Builder vs Consumer🔧One job, one pipe… what if it gets cut? #shorts #discipline #mindset #motivation | Slow Mind  | https://www.youtube.com/shorts/t_a0TgXJocw |
+| ✅ | 50.56× | 547,740 | 11.4 | Motivation vs Discipline vs Obsession: Who Holds On Longest Over The Shark Sea? 💀 | DOER DAILY | https://www.youtube.com/shorts/ZWUuG3WZHrw |
+| ✅ | 48.42× | 1,177,301 | 1.4 | Teacher Gave Him A C. He Ran On It  #animation #motivation | NØ EXCUSES | https://www.youtube.com/shorts/9x52LJ46Zds |
+| ✅ | 48.17× | 69,444 | 8.0 | Smart Beats Hard #discipline #motivation | Two Paths | https://www.youtube.com/shorts/19MRYg2DqN8 |
+| ✅ | 47.83× | 821,543 | 7.7 | Who Stops the Train?  CALM vs RAGE vs EGO #stickman #motivation #motivational #animation #shorts | Mindset Race | https://www.youtube.com/shorts/v6fx3X_h57Y |
+|  | 43.47× | 31,003,701 | 28.5 | Mentalities Stuck In Prison: Who Escapes First? #shorts | Varkyn | https://www.youtube.com/shorts/oKhoUx_J-KQ |
+|  | 43.42× | 1,212,134 | 28.2 | EGO vs DISCIPLINE vs ANGER 🩸 Who Lasts Longest? #motivation #discipline | MindHold | https://www.youtube.com/shorts/aRfFBeI-Rc0 |
+|  | 42.52× | 8,333,105 | 22.4 | Motivation vs Discipline vs Obsession: Who Climbs Out Of The Snake Pit 🐍 #motivation  #discipline | DeepThought Animation | https://www.youtube.com/shorts/6ihRQA-FeJA |
+| ✅ | 41.93× | 302,857 | 5.3 | The Plate Came Back Clean #ego #discipline #stickman #cooking #shorts | marukunAnimated | https://www.youtube.com/shorts/1rv8VxyTpO8 |
+| ✅ | 41.2× | 59,391 | 3.0 | Dont Turn Back Now  #discipline #animation #motivation | Two Paths | https://www.youtube.com/shorts/QahXjkcbDvM |
+| ✅ | 40.56× | 58,471 | 4.3 | Your Time Will Come #discipline #animation #motivation | Two Paths | https://www.youtube.com/shorts/MSX20uahPfU |
+|  | 40.39× | 3,189,979 | 15.5 | Motivation vs Discipline vs Obsession: Who Escapes The Tiger Cave First 🐯 #motivation #discipline | Stick Works | https://www.youtube.com/shorts/EN0vKcn7GTA |
+| ✅ | 39.85× | 536,914 | 10.6 | Motivation vs Discipline vs Obsession vs Madness: Who Survives Dinner? 🌶️ #shorts | Kenetic__Motion | https://www.youtube.com/shorts/AynKoyJTT5I |
 
 ## Medianas por canal
 
 | Canal | Suscriptores | Shorts contados | Mediana |
 |---|---|---|---|
-| MindFrame Animation  | 152,000 | 27 | 1075794 |
-| Simply Animated | 692,000 | 50 | 2452463 |
-| DeepThought Animation | 65,500 | 41 | 190958 |
-| Stickoic Animation | 3,370 | 48 | 6136 |
-| Mindset Race | 3,680 | 34 | 17067 |
-| Shadow Animated | 12,100 | 50 | 41846 |
-| The Animated Mind | 9,170 | 38 | 35015 |
-| MindHold | 21,000 | 49 | 33398 |
+| MindFrame Animation  | 153,000 | 27 | 1076627 |
+| Simply Animated | 702,000 | 50 | 2774262 |
+| DeepThought Animation | 65,600 | 40 | 195979 |
+| Stickoic Animation | 3,380 | 47 | 6528 |
+| Mindset Race | 3,810 | 37 | 17176 |
+| Shadow Animated | 12,500 | 50 | 41874 |
+| The Animated Mind | 9,200 | 40 | 32498 |
+| MindHold | 21,200 | 49 | 27917 |
 | WhoLasts Animation | 5,310 | 0 | — |
-| Stick Motivation  | 12,900 | 27 | 31855 |
-| Mindset Escape | 48,000 | 43 | 99446 |
-| stress films | 566 | 19 | 2532 |
-| Slow Mind  | 8,530 | 50 | 26889 |
-| Varkyn | 71,400 | 24 | 625204 |
-| Yellow Scarf Animated | 4,870 | 23 | 12038 |
-| Which One Animation | 16,300 | 50 | 128283 |
-| Only One Finishes | 10,600 | 38 | 34587 |
-| MindShift Animation | 3,810 | 12 | 25442 |
-| Kenetic__Motion | 10,600 | 35 | 15345 |
-| The Stick Theater | 1,900 | 9 | 65958 |
-| I am Stayhungry | 1,020 | 28 | 25905 |
-| Trait Duels | 185 | 8 | 13527 |
-| MindsetEvolving | 30,800 | 46 | 39695 |
-| Two Paths | 5,820 | 50 | 1110 |
-| NØ EXCUSES | 8,090 | 48 | 21998 |
-| Grit Club | 9,330 | 19 | 30384 |
-| 𝐔𝐧𝐐𝐮𝐢𝐭 | 7,800 | 24 | 20450 |
-| Stickman Mindset | 1,450 | 10 | 2001 |
-| Galactic Psycho | 12,400 | 49 | 32070 |
-| Fiizz clips | 5,670 | 50 | 12407 |
-| DOER DAILY | 5,490 | 48 | 10241 |
-| stikoo2.0 | 3,350 | 18 | 1287 |
-| Discipline In Motion | 3,960 | 20 | 44131 |
-| Stick Rivals | 1,890 | 50 | 3412 |
-| Mind Frame | 25,300 | 44 | 69419 |
+| Stick Motivation  | 13,300 | 28 | 32515 |
+| Mindset Escape | 48,100 | 44 | 98892 |
+| stress films | 695 | 21 | 3509 |
+| marukunAnimated | 1,140 | 18 | 7223 |
+| True Frames | 17,600 | 38 | 8395 |
+| Slow Mind  | 10,900 | 50 | 27863 |
+| The Animated Moves | 918 | 12 | 3884 |
+| Varkyn | 71,800 | 24 | 713204 |
+| Only One Finishes | 10,800 | 40 | 34093 |
+| MindShift Animation | 4,230 | 13 | 34462 |
+| Kenetic__Motion | 10,800 | 36 | 13474 |
+| I am Stayhungry | 1,090 | 29 | 25463 |
+| Trait Duels | 192 | 10 | 12431 |
+| Two Paths | 9,870 | 48 | 1441 |
+| Stick Works | 41,100 | 18 | 78979 |
+| NØ EXCUSES | 10,600 | 48 | 24313 |
+| Whatnot Motion | 9,570 | 22 | 36613 |
+| Stickman Mindset | 1,720 | 11 | 7650 |
+| Galactic Psycho | 12,500 | 49 | 31356 |
+| Fiizz clips | 5,760 | 50 | 10921 |
+| DOER DAILY | 5,550 | 48 | 10833 |
+| stikoo2.0 | 3,340 | 19 | 1275 |
+| Discipline In Motion | 4,630 | 21 | 64879 |
+| The Stick Theater | 1,910 | 10 | 61822 |
+| Stick Rivals | 1,950 | 50 | 3683 |
+| Which One Animation | 16,400 | 50 | 117448 |
